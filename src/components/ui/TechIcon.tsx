@@ -30,6 +30,8 @@ function mono(bg: string, label: string, fg = "#FFFFFF"): BrandSpec {
 }
 
 const BRANDS: Record<string, BrandSpec> = {
+  vitest: mono("#1F2A1B", "Vt", "#A3E635"),
+  junit: mono("#25A162", "JU"),
   playwright: mono("#2D4F3C", "Pw", "#7EE787"),
   selenium: mono("#43B02A", "Se"),
   cypress: mono("#1B1E2E", "Cy", "#69D3A7"),

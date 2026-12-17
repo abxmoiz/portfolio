@@ -19,6 +19,10 @@ import { ContactHeroButton } from "@/components/ui/ContactModal";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { TechSwitcher } from "@/components/home/TechSwitcher";
 import { ProjectsShowcase } from "@/components/home/ProjectsShowcase";
+import { SectionTitle } from "@/components/ui/SectionTitle";
+import { TechMarquee } from "@/components/home/TechMarquee";
+import { EngineeringInNumbers } from "@/components/charts/EngineeringInNumbers";
+import { SystemMap } from "@/components/charts/SystemMap";
 import { StatsStrip } from "@/components/charts/StatsStrip";
 import { CareerTimeline } from "@/components/charts/CareerTimeline";
 import { ExperienceShowcase } from "@/components/home/ExperienceShowcase";
@@ -53,7 +57,7 @@ export default function HomePage() {
                   width={128}
                   height={128}
                   priority
-                  className="h-20 w-20 shrink-0 rounded-full border-2 border-orange-400/60 object-cover object-[50%_12%] shadow-lg shadow-black/40 sm:h-32 sm:w-32"
+                  className="h-20 w-20 shrink-0 rounded-full border-2 border-orange-400/60 object-cover object-[50%_20%] shadow-lg shadow-black/40 sm:h-32 sm:w-32"
                 />
                 <div className="min-w-0">
                   <h1 className="text-2xl font-bold tracking-tight sm:text-5xl xl:text-6xl">
@@ -113,7 +117,7 @@ export default function HomePage() {
                     Core Stack
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                    React / TypeScript · Java (Spring Boot) · PostgreSQL / PostGIS · Playwright &amp; Selenium
+                    React / TypeScript · Java (Spring Boot) · PostgreSQL / PostGIS · Vitest &amp; JUnit
                   </p>
                 </div>
 
@@ -144,12 +148,14 @@ export default function HomePage() {
         <StatsStrip />
       </ScrollReveal>
 
+      <TechMarquee />
+
       {/* EXPERIENCE */}
       <section id="experience" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
-          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+          <SectionTitle n="01" eyebrow="Career" hint="Four roles, from QA to full-stack engineering.">
             Experience
-          </h2>
+          </SectionTitle>
         </ScrollReveal>
 
         <ScrollReveal delay={0.04}>
@@ -161,16 +167,24 @@ export default function HomePage() {
         </ScrollReveal>
       </section>
 
+      {/* IMPACT */}
+      <section id="impact" className="scroll-mt-28 space-y-6">
+        <ScrollReveal>
+          <SectionTitle n="02" eyebrow="Impact" hint="Counted from my own merged git history, not estimated.">
+            Engineering in Numbers
+          </SectionTitle>
+        </ScrollReveal>
+        <EngineeringInNumbers />
+        <SystemMap />
+      </section>
+
       {/* SELECTED PROJECTS */}
       <section id="projects" className="scroll-mt-28 space-y-6">
         <ScrollReveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <SectionTitle n="03" eyebrow="Work" hint="Production work at Premergency plus my final-year IoT project. Open any card for the engineering trade-offs.">
               Selected Projects
-            </h2>
-            <p className="mt-1 text-xs text-slate-400 sm:text-sm">
-              Production work at Premergency plus my final-year IoT project. Open any card for the architecture and engineering trade-offs.
-            </p>
+            </SectionTitle>
           </div>
           <a
             href={PROFILE.githubUrl}
@@ -189,9 +203,9 @@ export default function HomePage() {
       {/* CORE SKILLS */}
       <section id="skills" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
-          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+          <SectionTitle n="04" eyebrow="Toolbox">
             Core Skills
-          </h2>
+          </SectionTitle>
         </ScrollReveal>
 
         <SpotlightCard className="p-6 sm:p-8">
@@ -203,9 +217,9 @@ export default function HomePage() {
       <section id="credentials" className="scroll-mt-28 space-y-6">
         <div id="education" className="scroll-mt-28" aria-hidden="true" />
         <ScrollReveal>
-          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+          <SectionTitle n="05" eyebrow="Background">
             Education &amp; Certifications
-          </h2>
+          </SectionTitle>
         </ScrollReveal>
 
         <SpotlightCard className="p-6 sm:p-8">

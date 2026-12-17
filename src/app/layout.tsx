@@ -25,7 +25,7 @@ const arcadeDisplay = Chakra_Petch({
 export const metadata: Metadata = {
   title: "Abdul Moiz | Software Engineer & QA Automation",
   description:
-    "Portfolio of Abdul Moiz, a Software Engineer and QA & Automation specialist based in Bonn, Germany. React, TypeScript, Spring Boot, PostGIS, Playwright.",
+    "Portfolio of Abdul Moiz, a Software Engineer and QA & Automation specialist based in Bonn, Germany. React, TypeScript, Spring Boot, PostGIS, automated testing.",
 };
 
 export default function RootLayout({

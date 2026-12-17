@@ -6,10 +6,10 @@ import { SpotlightCard } from "@/components/ui/SpotlightCard";
 
 const STATS = [
   { to: 3, suffix: "+", label: "Years in QA & software", accent: "text-blue-300" },
-  { to: 15, suffix: "+", label: "Features shipped end to end", accent: "text-orange-300" },
-  { to: 40, suffix: "+", label: "Automated E2E tests", accent: "text-blue-300" },
-  { to: 120, suffix: "+", label: "Test cases executed (Huawei CBS)", accent: "text-orange-300" },
-  { to: 10, suffix: "k+", label: "Map coordinates processed", accent: "text-blue-300" },
+  { to: 49, suffix: "", label: "Merged pull requests at Premergency", accent: "text-orange-300" },
+  { to: 447, suffix: "", label: "Automated test cases written", accent: "text-blue-300" },
+  { to: 79, suffix: "k+", label: "Lines of code added (gross)", accent: "text-orange-300" },
+  { to: 120, suffix: "+", label: "Test cases executed at Huawei CBS", accent: "text-blue-300" },
   { to: 95, suffix: "%", label: "Smart Bin sorting accuracy", accent: "text-orange-300" },
 ];
 

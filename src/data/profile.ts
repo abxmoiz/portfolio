@@ -61,7 +61,7 @@ export const PROFILE = {
   headline: "Software Engineer | QA & Automation Specialist",
   status: "Working Student @ Premergency",
   location: "Bonn, Germany",
-  bio: "Master's student in Computer Science at the University of Bonn with 3+ years of experience across software testing, QA automation and full-stack development. At Premergency I ship React / TypeScript interfaces, Spring Boot APIs and PostGIS-backed map features, and I keep them honest with Playwright and Selenium end-to-end suites.",
+  bio: "Master's student in Computer Science at the University of Bonn with 3+ years of experience across software testing, QA automation and full-stack development. At Premergency I ship React / TypeScript interfaces, Spring Boot APIs and PostGIS-backed map features, and back them with 447 automated tests.",
   githubUrl: "https://github.com/abxmoiz",
   linkedinUrl: "https://linkedin.com/in/abxmoiz",
   email: "abxmoiz.work@gmail.com",
@@ -82,9 +82,9 @@ export const MARQUEE_ROW_1: { name: string; iconKey: string }[] = [
 ];
 
 export const MARQUEE_ROW_2: { name: string; iconKey: string }[] = [
-  { name: "Playwright", iconKey: "playwright" },
-  { name: "Selenium", iconKey: "selenium" },
-  { name: "Cypress", iconKey: "cypress" },
+  { name: "Vitest", iconKey: "vitest" },
+  { name: "JUnit 5", iconKey: "junit" },
+  { name: "pytest", iconKey: "python" },
   { name: "Postman", iconKey: "postman" },
   { name: "Docker", iconKey: "docker" },
   { name: "GitHub Actions", iconKey: "github" },
@@ -121,12 +121,12 @@ export const TECH_CATEGORIES: TechCategory[] = [
     id: "qa",
     label: "Test Automation & QA",
     items: [
-      { name: "Playwright", tag: "E2E Automation", iconKey: "playwright" },
-      { name: "Selenium", tag: "Page Object Model", iconKey: "selenium" },
-      { name: "Cypress", tag: "Web Testing", iconKey: "cypress" },
-      { name: "Postman & pytest", tag: "API Testing", iconKey: "postman" },
-      { name: "Functional & Regression", tag: "STLC", iconKey: "qa" },
-      { name: "JIRA", tag: "Defect Tracking", iconKey: "jira" },
+      { name: "Vitest", tag: "Frontend Unit Tests", iconKey: "vitest" },
+      { name: "JUnit 5 & MockMvc", tag: "Backend + DB Tests", iconKey: "junit" },
+      { name: "pytest", tag: "Importer Tests", iconKey: "python" },
+      { name: "Playwright & Selenium", tag: "E2E Tooling", iconKey: "playwright" },
+      { name: "Postman", tag: "API Testing", iconKey: "postman" },
+      { name: "Functional & Regression", tag: "STLC · JIRA", iconKey: "qa" },
     ],
   },
   {
@@ -155,25 +155,25 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     summary:
       "Full-stack engineer on a multi-tenant SaaS platform that helps public emergency services analyse operational data on dashboards and interactive maps.",
     metrics: [
-      { label: "Features Shipped", value: "15+ End-to-End" },
-      { label: "E2E Test Cases", value: "40+ Playwright / Selenium" },
-      { label: "Geo Data", value: "10k+ Coordinates" },
+      { label: "Merged PRs", value: "49" },
+      { label: "Automated Tests", value: "447" },
+      { label: "Flyway Migrations", value: "8" },
     ],
     tech: [
       { name: "React", iconKey: "react" },
       { name: "TypeScript", iconKey: "typescript" },
       { name: "Spring Boot", iconKey: "spring" },
       { name: "PostGIS", iconKey: "postgis" },
-      { name: "Playwright", iconKey: "playwright" },
+      { name: "Vitest", iconKey: "vitest" },
       { name: "Kubernetes", iconKey: "kubernetes" },
     ],
     highlights: [
-      "Delivered 15+ user-facing features end to end, from React UI to Spring Boot REST endpoints, SQL and Flyway migrations.",
-      "Built geospatial map features with Mapbox GL, deck.gl and PostGIS: location management, reachability areas (isochrones) and population coverage.",
-      "Redesigned large data tables with multi-column sorting, saved preferences, CSV export and two-way table–map sync.",
-      "Maintain 40+ end-to-end tests in Playwright and Selenium using the Page Object Model.",
+      "Delivered 49 merged pull requests end to end: React UI, Spring Boot REST endpoints, SQL and Flyway migrations, across 231 merged commits.",
+      "Built geospatial planning tools with Mapbox GL, deck.gl and PostGIS vector tiles: locations, reachability areas (isochrones) and population coverage.",
+      "Designed an audited value-history model in PostgreSQL (partial unique indexes, advisory locks) and large server-sorted tables with saved views and CSV export.",
+      "Wrote 447 automated test cases (Vitest, JUnit 5, MockMvc, pytest), including an automated German/English translation check.",
     ],
-    caseStudyHref: "/projects/geospatial-analytics-platform",
+    caseStudyHref: "/projects/geospatial-planning-tools",
   },
   {
     id: "huawei",
@@ -258,7 +258,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
     location: "Bonn, Germany",
     distinction: "In Progress",
     summary:
-      "Master's programme in Computer Science alongside a working-student engineering role.",
+      "Master's programme in Computer Science, studied alongside a working-student engineering role.",
     tech: [
       { name: "Computer Science", iconKey: "bonn" },
     ],
@@ -290,7 +290,7 @@ export const CV_DOCUMENTS: CvDocument[] = [
     id: "cv-main",
     title: "Abdul Moiz: Software Engineer & QA Automation",
     language: "English",
-    focus: "React / TypeScript, Spring Boot, PostGIS, Playwright & Selenium",
+    focus: "React / TypeScript, Spring Boot, PostGIS, automated testing",
     updated: "2026 Edition",
     summary: "Full CV with experience, education, skills and projects.",
     pdfPath: "/cv/Abdul_Moiz_Resume.pdf",

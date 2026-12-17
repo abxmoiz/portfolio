@@ -8,12 +8,12 @@ import { FEATURED_PROJECTS, type ProjectCategory } from "@/data/projects";
 import { ProjectVisual } from "@/components/charts/ProjectVisual";
 import { SpotlightCard } from "@/components/ui/SpotlightCard";
 
-const PROJECT_TABS: { id: "featured" | ProjectCategory | "all"; label: string }[] = [
+const PROJECT_TABS: { id: "featured" | ProjectCategory; label: string }[] = [
   { id: "featured", label: "Featured" },
-  { id: "Full-Stack & GIS", label: "Full-Stack & GIS" },
-  { id: "IoT & Embedded", label: "IoT & Embedded" },
+  { id: "Maps & GIS", label: "Maps & GIS" },
+  { id: "Data & Backend", label: "Data & Backend" },
   { id: "Testing & QA", label: "Testing & QA" },
-  { id: "all", label: "All Repositories" },
+  { id: "IoT & Embedded", label: "IoT & Embedded" },
 ];
 
 function GitHubMark({ className = "h-3.5 w-3.5" }: { className?: string }) {
@@ -26,11 +26,10 @@ function GitHubMark({ className = "h-3.5 w-3.5" }: { className?: string }) {
 
 /** Portfolio project showcase with category filtering. */
 export function ProjectsShowcase() {
-  const [activeTab, setActiveTab] = useState<"featured" | ProjectCategory | "all">("featured");
+  const [activeTab, setActiveTab] = useState<"featured" | ProjectCategory>("featured");
 
   const projects = FEATURED_PROJECTS.filter((p) => {
     if (activeTab === "featured") return p.featured;
-    if (activeTab === "all") return true;
     return p.category === activeTab;
   });
 
@@ -51,7 +50,7 @@ export function ProjectsShowcase() {
               aria-selected={active}
               onClick={() => setActiveTab(tab.id)}
               className={`relative flex items-center justify-center rounded-xl px-2.5 py-2 text-center text-[11px] sm:px-3 sm:py-2.5 sm:text-xs font-medium transition-all ${
-                tab.id === "all" ? "col-span-2 sm:col-span-1" : ""
+                tab.id === "IoT & Embedded" ? "col-span-2 sm:col-span-1" : ""
               } ${
                 active
                   ? "border border-amber-300/40 text-slate-950 font-bold shadow-lg shadow-orange-500/30"

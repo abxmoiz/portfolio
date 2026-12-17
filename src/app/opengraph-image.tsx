@@ -25,7 +25,7 @@ export default function Image() {
           Software Engineer | QA &amp; Automation
         </div>
         <div style={{ fontSize: 28, color: "#94a3b8", marginTop: 36, display: "flex" }}>
-          React · TypeScript · Spring Boot · PostGIS · Playwright
+          React · TypeScript · Spring Boot · PostGIS · Vitest · JUnit
         </div>
       </div>
     ),

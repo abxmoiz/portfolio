@@ -59,7 +59,7 @@ export function Preloader() {
                 Abdul Moiz
               </p>
               <p className="mt-1 font-mono-code text-[11px] tracking-widest text-blue-400">
-                FULL-STACK &amp; AI DEVELOPER
+                SOFTWARE ENGINEER &amp; QA AUTOMATION
               </p>
             </motion.div>
 
