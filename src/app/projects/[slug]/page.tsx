@@ -1,3 +1,4 @@
+import { ProjectVisual } from "@/components/charts/ProjectVisual";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CheckCircle2, ExternalLink } from "lucide-react";
@@ -79,6 +80,8 @@ export default async function ProjectCaseStudyPage({
               )}
             </div>
           </div>
+
+          <ProjectVisual slug={project.slug} className="mt-6 h-48 w-full sm:h-64" />
 
           <div className="mt-6 border-t border-white/10 pt-6">
             <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-200">

@@ -19,6 +19,8 @@ import { ContactHeroButton } from "@/components/ui/ContactModal";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { TechSwitcher } from "@/components/home/TechSwitcher";
 import { ProjectsShowcase } from "@/components/home/ProjectsShowcase";
+import { StatsStrip } from "@/components/charts/StatsStrip";
+import { CareerTimeline } from "@/components/charts/CareerTimeline";
 import { ExperienceShowcase } from "@/components/home/ExperienceShowcase";
 import { CERTIFICATIONS, CV_DOCUMENTS, EDUCATION_ITEMS, PROFILE } from "@/data/profile";
 
@@ -48,10 +50,10 @@ export default function HomePage() {
                 <Image
                   src="/images/abdul-moiz.jpg"
                   alt={PROFILE.name}
-                  width={112}
-                  height={112}
+                  width={128}
+                  height={128}
                   priority
-                  className="h-16 w-16 shrink-0 rounded-full border-2 border-orange-400/60 object-cover object-[50%_12%] shadow-lg shadow-black/40 sm:h-28 sm:w-28"
+                  className="h-20 w-20 shrink-0 rounded-full border-2 border-orange-400/60 object-cover object-[50%_12%] shadow-lg shadow-black/40 sm:h-32 sm:w-32"
                 />
                 <div className="min-w-0">
                   <h1 className="text-2xl font-bold tracking-tight sm:text-5xl xl:text-6xl">
@@ -80,10 +82,10 @@ export default function HomePage() {
                     <ArrowDownRight className="h-4 w-4" />
                   </span>
                 </MagneticButton>
-                <MagneticButton href="#contact" className="w-full sm:w-auto">
-                  <span className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:border-orange-400/60 sm:px-5 sm:py-3">
+                <MagneticButton href="/cv/Abdul_Moiz_Resume.pdf" target="_blank" className="w-full sm:w-auto">
+                  <span className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-orange-400/40 bg-orange-500/15 px-4 py-2.5 text-sm font-medium text-orange-100 transition-colors hover:border-orange-400 sm:px-5 sm:py-3">
                     <FileText className="h-4 w-4 text-orange-400" />
-                    CVs
+                    Download CV
                   </span>
                 </MagneticButton>
                 <MagneticButton href={PROFILE.githubUrl} target="_blank" className="w-full sm:w-auto">
@@ -137,12 +139,21 @@ export default function HomePage() {
         </SpotlightCard>
       </section>
 
+      {/* HEADLINE NUMBERS */}
+      <ScrollReveal>
+        <StatsStrip />
+      </ScrollReveal>
+
       {/* EXPERIENCE */}
       <section id="experience" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
           <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
             Experience
           </h2>
+        </ScrollReveal>
+
+        <ScrollReveal delay={0.04}>
+          <CareerTimeline />
         </ScrollReveal>
 
         <ScrollReveal delay={0.08}>

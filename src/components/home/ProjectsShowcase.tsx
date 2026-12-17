@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { FEATURED_PROJECTS, type ProjectCategory } from "@/data/projects";
+import { ProjectVisual } from "@/components/charts/ProjectVisual";
 import { SpotlightCard } from "@/components/ui/SpotlightCard";
 
 const PROJECT_TABS: { id: "featured" | ProjectCategory | "all"; label: string }[] = [
@@ -99,7 +100,8 @@ export function ProjectsShowcase() {
               />
 
               <div>
-                <div className="flex flex-wrap items-center justify-between gap-2 pt-2 sm:gap-2.5 sm:pt-3">
+                <ProjectVisual slug={project.slug} className="mb-3 mt-2 h-36 w-full sm:h-40" />
+                <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-2.5">
                   <div className="flex min-w-0 items-center gap-2">
                     <span
                       className={`h-2 w-2 sm:h-2.5 sm:w-2.5 shrink-0 rounded-full ${
