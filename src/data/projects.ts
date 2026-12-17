@@ -71,12 +71,12 @@ export const FEATURED_PROJECTS: ProjectCaseStudy[] = [
       "Building and asset layers linked to tables (fly-to, tooltips) and coverage circles.",
     ],
     architectureSummary:
-      "React renders Mapbox GL and deck.gl layers; Spring Boot serves vector tiles and REST endpoints straight from PostGIS, with one schema per customer.",
+      "React renders Mapbox GL and deck.gl layers; Spring Boot serves vector tiles and REST endpoints straight from PostGIS.",
     architectureNodes: [
       { id: "ui", label: "React + TypeScript", role: "Map UI, location editing, layers", layer: "client" },
       { id: "map", label: "Mapbox GL + deck.gl", role: "Vector-tile and overlay rendering", layer: "client" },
       { id: "api", label: "Spring Boot", role: "REST and vector-tile endpoints, job status", layer: "orchestration" },
-      { id: "db", label: "PostgreSQL + PostGIS", role: "Spatial data, materialized views, tenant schemas", layer: "data" },
+      { id: "db", label: "PostgreSQL + PostGIS", role: "Spatial data, materialized views", layer: "data" },
     ],
     journey: [
       {

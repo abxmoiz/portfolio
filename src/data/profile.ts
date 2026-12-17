@@ -134,7 +134,7 @@ export const TECH_CATEGORIES: TechCategory[] = [
     label: "Platform & Tooling",
     items: [
       { name: "Docker", tag: "Containers", iconKey: "docker" },
-      { name: "Kubernetes & Helm", tag: "Multi-Tenant Deploys", iconKey: "kubernetes" },
+      { name: "Kubernetes & Helm", tag: "Deployment", iconKey: "kubernetes" },
       { name: "GitHub Actions", tag: "CI/CD", iconKey: "github" },
       { name: "Git", tag: "Version Control", iconKey: "git" },
       { name: "Agile & Scrum", tag: "Delivery", iconKey: "agile" },
