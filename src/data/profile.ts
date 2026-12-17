@@ -263,7 +263,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
       { name: "Computer Science", iconKey: "bonn" },
     ],
     highlights: [
-      "Combining advanced coursework with hands-on full-stack and test-automation work at Premergency.",
+      "Combining advanced coursework with hands-on full-stack engineering work at Premergency.",
     ],
   },
   {

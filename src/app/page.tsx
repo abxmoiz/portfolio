@@ -223,8 +223,11 @@ export default function HomePage() {
         <SpotlightCard className="p-6 sm:p-8">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
             <div className="lg:col-span-7">
-              {EDUCATION_ITEMS.map((edu) => (
-                <div key={edu.id}>
+              {EDUCATION_ITEMS.map((edu, idx) => (
+                <div
+                  key={edu.id}
+                  className={idx > 0 ? "mt-8 border-t border-white/10 pt-8" : ""}
+                >
                   <div className="flex flex-wrap items-center gap-2.5 text-xs text-slate-400">
                     <span className="inline-flex items-center gap-1.5 font-medium text-blue-300">
                       <GraduationCap className="h-4 w-4 shrink-0 text-blue-400" />
