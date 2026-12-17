@@ -1,0 +1,23 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" rx="12" fill="#07122E" />
+  <defs>
+    <linearGradient id="ha-icon-grad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="52%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M24 5L40.5 14.5V33.5L24 43L7.5 33.5V14.5L24 5Z"
+    stroke="url(#ha-icon-grad)"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M14 31.5V16.5M14 24H23M23 16.5V31.5M24.5 31.5L30.5 16.5L36.5 31.5M26.5 26.5H34.5"
+    stroke="url(#ha-icon-grad)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
