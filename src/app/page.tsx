@@ -22,7 +22,6 @@ import { ProjectsShowcase } from "@/components/home/ProjectsShowcase";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { TechMarquee } from "@/components/home/TechMarquee";
 import { EngineeringInNumbers } from "@/components/charts/EngineeringInNumbers";
-import { SystemMap } from "@/components/charts/SystemMap";
 import { StatsStrip } from "@/components/charts/StatsStrip";
 import { CareerTimeline } from "@/components/charts/CareerTimeline";
 import { ExperienceShowcase } from "@/components/home/ExperienceShowcase";
@@ -170,12 +169,11 @@ export default function HomePage() {
       {/* IMPACT */}
       <section id="impact" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
-          <SectionTitle n="02" eyebrow="Impact" hint="Counted from my own merged git history, not estimated.">
-            Engineering in Numbers
+          <SectionTitle n="02" eyebrow="Impact" hint="Counted from my own merged git history at Premergency, not estimated.">
+            Premergency in Numbers
           </SectionTitle>
         </ScrollReveal>
         <EngineeringInNumbers />
-        <SystemMap />
       </section>
 
       {/* SELECTED PROJECTS */}

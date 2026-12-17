@@ -13,7 +13,7 @@ const STATS = [
   { to: 95, suffix: "%", label: "Smart Bin sorting accuracy", accent: "text-orange-300" },
 ];
 
-function Counter({ to, suffix, accent }: { to: number; suffix: string; accent: string }) {
+export function Counter({ to, suffix, accent }: { to: number; suffix: string; accent: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.6 });
   const reduce = useReducedMotion();
