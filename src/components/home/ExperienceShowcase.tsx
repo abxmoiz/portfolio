@@ -28,7 +28,7 @@ export function ExperienceShowcase() {
               </div>
               {exp.current && (
                 <span className="shrink-0 rounded-full border border-emerald-400/35 bg-emerald-400/10 px-2.5 py-0.5 font-mono-code text-[10px] text-emerald-300">
-                  Recent
+                  Ongoing
                 </span>
               )}
             </div>

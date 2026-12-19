@@ -3,7 +3,6 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Calendar,
-  CheckCircle2,
   Download,
   FileText,
   Globe2,
@@ -20,9 +19,8 @@ import { TechIcon } from "@/components/ui/TechIcon";
 import { TechSwitcher } from "@/components/home/TechSwitcher";
 import { ProjectsShowcase } from "@/components/home/ProjectsShowcase";
 import { SectionTitle } from "@/components/ui/SectionTitle";
+import { JourneyButton } from "@/components/life/JourneyButton";
 import { TechMarquee } from "@/components/home/TechMarquee";
-import { EngineeringInNumbers } from "@/components/charts/EngineeringInNumbers";
-import { StatsStrip } from "@/components/charts/StatsStrip";
 import { CareerTimeline } from "@/components/charts/CareerTimeline";
 import { ExperienceShowcase } from "@/components/home/ExperienceShowcase";
 import { CERTIFICATIONS, CV_DOCUMENTS, EDUCATION_ITEMS, PROFILE } from "@/data/profile";
@@ -44,8 +42,11 @@ export default function HomePage() {
           <div className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
             <div className="min-w-0 lg:col-span-8">
               <div>
-                <div className="inline-flex items-center rounded-full border border-blue-400/30 bg-blue-500/15 px-3.5 py-1 text-xs text-blue-200">
-                  <span>{PROFILE.status}</span>
+                <div className="flex flex-wrap items-center gap-3">
+                  <div className="inline-flex items-center rounded-full border border-blue-400/30 bg-blue-500/15 px-3.5 py-1 text-xs text-blue-200">
+                    <span>{PROFILE.status}</span>
+                  </div>
+                  <JourneyButton />
                 </div>
               </div>
 
@@ -142,11 +143,6 @@ export default function HomePage() {
         </SpotlightCard>
       </section>
 
-      {/* HEADLINE NUMBERS */}
-      <ScrollReveal>
-        <StatsStrip />
-      </ScrollReveal>
-
       <TechMarquee />
 
       {/* EXPERIENCE */}
@@ -166,21 +162,11 @@ export default function HomePage() {
         </ScrollReveal>
       </section>
 
-      {/* IMPACT */}
-      <section id="impact" className="scroll-mt-28 space-y-6">
-        <ScrollReveal>
-          <SectionTitle n="02" eyebrow="Impact" hint="Counted from my own merged git history at Premergency, not estimated.">
-            Premergency in Numbers
-          </SectionTitle>
-        </ScrollReveal>
-        <EngineeringInNumbers />
-      </section>
-
       {/* SELECTED PROJECTS */}
       <section id="projects" className="scroll-mt-28 space-y-6">
         <ScrollReveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <SectionTitle n="03" eyebrow="Work" hint="Production work at Premergency plus my final-year IoT project. Open any card for the engineering trade-offs.">
+            <SectionTitle n="02" eyebrow="Work" hint="Production work at Premergency plus my final-year IoT project. Open any card for the engineering trade-offs.">
               Selected Projects
             </SectionTitle>
           </div>
@@ -201,7 +187,7 @@ export default function HomePage() {
       {/* CORE SKILLS */}
       <section id="skills" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
-          <SectionTitle n="04" eyebrow="Toolbox">
+          <SectionTitle n="03" eyebrow="Toolbox">
             Core Skills
           </SectionTitle>
         </ScrollReveal>
@@ -215,101 +201,56 @@ export default function HomePage() {
       <section id="credentials" className="scroll-mt-28 space-y-6">
         <div id="education" className="scroll-mt-28" aria-hidden="true" />
         <ScrollReveal>
-          <SectionTitle n="05" eyebrow="Background">
+          <SectionTitle n="04" eyebrow="Background">
             Education &amp; Certifications
           </SectionTitle>
         </ScrollReveal>
 
-        <SpotlightCard className="p-6 sm:p-8">
-          <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
-            <div className="lg:col-span-7">
-              {EDUCATION_ITEMS.map((edu, idx) => (
-                <div
-                  key={edu.id}
-                  className={idx > 0 ? "mt-8 border-t border-white/10 pt-8" : ""}
-                >
-                  <div className="flex flex-wrap items-center gap-2.5 text-xs text-slate-400">
-                    <span className="inline-flex items-center gap-1.5 font-medium text-blue-300">
-                      <GraduationCap className="h-4 w-4 shrink-0 text-blue-400" />
-                      {edu.institution}
-                    </span>
-                    <span className="inline-flex items-center rounded-full border border-orange-400/35 bg-orange-500/15 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-orange-200">
-                      {edu.distinction}
-                    </span>
-                    <span className="inline-flex items-center gap-1.5">
-                      <MapPin className="h-3.5 w-3.5 shrink-0 text-orange-400" />
-                      {edu.location}
-                    </span>
-                    <span className="inline-flex items-center gap-1.5 font-mono-code">
-                      <Calendar className="h-3.5 w-3.5 shrink-0 text-slate-400" />
-                      {edu.period}
-                    </span>
-                  </div>
-
-                  <h3 className="mt-4 text-xl font-bold text-white sm:text-2xl">
-                    {edu.degree}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-300">
-                    {edu.summary}
-                  </p>
-
-                  <ul className="mt-4 space-y-2">
-                    {edu.highlights.slice(0, 3).map((h) => (
-                      <li
-                        key={h}
-                        className="flex items-start gap-2.5 text-xs leading-relaxed text-slate-200 sm:text-sm"
-                      >
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-orange-400" />
-                        <span>{h}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-
-            <div className="border-t border-white/10 pt-6 lg:col-span-5 lg:border-t-0 lg:border-l lg:pl-8 lg:pt-0">
-              <p className="font-mono-code text-[10px] uppercase tracking-widest text-slate-400">
-                Certifications
-              </p>
-              <div className="mt-3 divide-y divide-white/10">
-                {CERTIFICATIONS.map((cert) => (
-                  <div
-                    key={cert.id}
-                    className="flex flex-col gap-2 py-3.5 first:pt-1 last:pb-0"
-                  >
-                    <div className="flex items-start gap-3">
-                      <span className="mt-0.5 shrink-0">
-                        <TechIcon iconKey={cert.iconKey} size="sm" />
-                      </span>
-                      <div className="min-w-0 flex-1">
-                        <h3 className="text-sm font-semibold text-white">{cert.title}</h3>
-                        <p className="mt-0.5 text-xs text-slate-400">
-                          {cert.issuer} · {cert.issued}
-                          {cert.credentialId ? ` · ID ${cert.credentialId}` : ""}
-                        </p>
-                        <p className="mt-1.5 text-xs leading-relaxed text-slate-300">
-                          {cert.focus}
-                        </p>
-                        {cert.credentialUrl && (
-                          <a
-                            href={cert.credentialUrl}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-medium text-white transition-colors hover:border-orange-400/60 hover:text-orange-200"
-                          >
-                            {cert.credentialUrl.startsWith("/") ? "View Certificate" : "Verify Credential"}
-                            <ArrowUpRight className="h-3 w-3 text-orange-400" />
-                          </a>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-                ))}
+        <div className="grid gap-4 md:grid-cols-2">
+          {EDUCATION_ITEMS.map((edu, idx) => (
+            <SpotlightCard key={edu.id} delay={idx * 0.06} className="h-full p-6 sm:p-7">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-blue-400/30 bg-blue-500/15">
+                  <GraduationCap className="h-5 w-5 text-blue-300" />
+                </span>
+                <span className="rounded-full border border-orange-400/35 bg-orange-500/15 px-3 py-1 font-mono-code text-[11px] font-medium text-orange-200">
+                  {edu.distinction}
+                </span>
               </div>
-            </div>
-          </div>
-        </SpotlightCard>
+              <h3 className="mt-5 text-xl font-bold text-white">{edu.degree}</h3>
+              <p className="mt-1 text-sm font-medium text-blue-300">{edu.institution}</p>
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-400">
+                <span className="inline-flex items-center gap-1.5 font-mono-code">
+                  <Calendar className="h-3.5 w-3.5" />
+                  {edu.period}
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-3.5 w-3.5 text-orange-400" />
+                  {edu.location}
+                </span>
+              </div>
+              <p className="mt-4 border-t border-white/10 pt-4 text-sm leading-relaxed text-slate-300">
+                {edu.highlights[0]}
+              </p>
+            </SpotlightCard>
+          ))}
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2">
+          {CERTIFICATIONS.map((cert, idx) => (
+            <SpotlightCard key={cert.id} delay={idx * 0.06} className="h-full p-5">
+              <div className="flex items-center gap-4">
+                <TechIcon iconKey={cert.iconKey} />
+                <div className="min-w-0">
+                  <h3 className="text-sm font-semibold text-white">{cert.title}</h3>
+                  <p className="mt-0.5 text-xs text-slate-400">
+                    {cert.issuer} · {cert.focus}
+                  </p>
+                </div>
+              </div>
+            </SpotlightCard>
+          ))}
+        </div>
       </section>
 
       {/* CV HUB & CONTACT */}

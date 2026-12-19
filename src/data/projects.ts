@@ -273,7 +273,7 @@ export const FEATURED_PROJECTS: ProjectCaseStudy[] = [
   {
     slug: "test-engineering",
     title: "Test Engineering",
-    subtitle: "447 Automated Test Cases",
+    subtitle: "Premergency · Quality built in",
     category: "Testing & QA",
     featured: true,
     tagline:
@@ -283,16 +283,16 @@ export const FEATURED_PROJECTS: ProjectCaseStudy[] = [
     tags: ["Vitest", "JUnit 5", "MockMvc", "pytest"],
     accent: "pink",
     metrics: [
-      { label: "Test Cases", value: "447" },
-      { label: "Test Files", value: "46" },
+      { label: "Levels", value: "Unit · Controller · DB" },
+      { label: "Languages", value: "TS · Java · Python" },
       { label: "Frameworks", value: "Vitest · JUnit · pytest" },
     ],
     overview:
       "I write tests with the code I ship. Frontend logic is covered by Vitest, backend by JUnit 5 with Mockito and MockMvc, SQL functions and migrations by database tests against PostgreSQL, and the importer by pytest. Earlier QA roles at Huawei, Mountain Tech and on freelance projects shaped this habit.",
     features: [
-      "Vitest: state logic, date formatting, map sync and retry logic, table definitions, notifications (284 cases).",
-      "JUnit 5 + Mockito + MockMvc: unit, controller and database tests that run SQL functions and migrations (98 cases).",
-      "pytest: CSV importer time-zone conversion and completing time-only values (65 cases).",
+      "Vitest: state logic, date formatting, map sync and retry logic, table definitions, notifications.",
+      "JUnit 5 + Mockito + MockMvc: unit, controller and database tests that run SQL functions and migrations.",
+      "pytest: CSV importer time-zone conversion and completing time-only values.",
       "Automated German/English translation check that flags missing and unused texts.",
     ],
     architectureSummary: "Each layer has its own fast test suite, run locally with yarn test and the Java and Python test runners.",

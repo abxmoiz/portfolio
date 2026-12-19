@@ -13,12 +13,11 @@ import { cn } from "@/lib/utils";
 const NAV_LINKS = [
   { label: "About", href: "/#about" },
   { label: "Experience", href: "/#experience" },
-  { label: "Impact", href: "/#impact" },
   { label: "Projects", href: "/#projects" },
   { label: "Skills", href: "/#skills" },
-  { label: "Credentials", href: "/#credentials" },
+  { label: "Education", href: "/#credentials" },
   { label: "CVs", href: "/#contact" },
-  { label: "Life", href: "/life" },
+  { label: "✦ My Journey", href: "/life" },
 ];
 
 export function Navbar() {
@@ -73,6 +72,7 @@ export function Navbar() {
                 onMouseEnter={() => setHovered(item.href)}
                 className={cn(
                   "relative rounded-full px-2.5 py-1.5 text-xs font-medium transition-colors lg:px-3.5 lg:py-2 lg:text-sm",
+                  item.href === "/life" && "border border-orange-400/60 bg-orange-500/20 font-semibold text-orange-100",
                   showPill || isCurrentRoute
                     ? "text-white"
                     : "text-slate-300 hover:text-white"

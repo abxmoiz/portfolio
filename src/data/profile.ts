@@ -61,7 +61,7 @@ export const PROFILE = {
   headline: "Software Engineer | QA & Automation Specialist",
   status: "Working Student @ Premergency",
   location: "Bonn, Germany",
-  bio: "Master's student in Computer Science at the University of Bonn with 3+ years of experience across software testing, QA automation and full-stack development. At Premergency I ship React / TypeScript interfaces, Spring Boot APIs and PostGIS-backed map features, and back them with 447 automated tests.",
+  bio: "Master's student in Computer Science at the University of Bonn with 3+ years of experience across software testing, QA automation and full-stack development. At Premergency I ship React / TypeScript interfaces, Spring Boot APIs and PostGIS-backed map features, and back them with automated tests.",
   githubUrl: "https://github.com/abxmoiz",
   linkedinUrl: "https://linkedin.com/in/abxmoiz",
   email: "abxmoiz.work@gmail.com",
@@ -155,9 +155,9 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     summary:
       "Full-stack engineer on a multi-tenant SaaS platform that helps public emergency services analyse operational data on dashboards and interactive maps.",
     metrics: [
-      { label: "Merged PRs", value: "49" },
-      { label: "Automated Tests", value: "447" },
-      { label: "Flyway Migrations", value: "8" },
+      { label: "Scope", value: "Full Stack" },
+      { label: "Domain", value: "Maps & Dashboards" },
+      { label: "Status", value: "Ongoing" },
     ],
     tech: [
       { name: "React", iconKey: "react" },
@@ -168,10 +168,10 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
       { name: "Kubernetes", iconKey: "kubernetes" },
     ],
     highlights: [
-      "Delivered 49 merged pull requests end to end: React UI, Spring Boot REST endpoints, SQL and Flyway migrations, across 231 merged commits.",
+      "Building features end to end: React UI, Spring Boot REST endpoints, SQL and Flyway migrations.",
       "Built geospatial planning tools with Mapbox GL, deck.gl and PostGIS vector tiles: locations, reachability areas (isochrones) and population coverage.",
       "Designed an audited value-history model in PostgreSQL (partial unique indexes, advisory locks) and large server-sorted tables with saved views and CSV export.",
-      "Wrote 447 automated test cases (Vitest, JUnit 5, MockMvc, pytest), including an automated German/English translation check.",
+      "Writing automated tests with the code I ship (Vitest, JUnit 5, MockMvc, pytest), including an automated German/English translation check.",
     ],
     caseStudyHref: "/projects/geospatial-planning-tools",
   },

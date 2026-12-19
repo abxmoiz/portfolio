@@ -95,7 +95,7 @@ function TestsVisual() {
       <g transform="translate(24 18)">
         <rect width="352" height="164" rx="10" fill="#101C3C" stroke="#25345E" />
         <rect x="14" y="12" width="64" height="16" rx="8" fill="#0F3D2E" stroke={GREEN} />
-        <text x="46" y="24" textAnchor="middle" fontSize="9" fill={GREEN} fontFamily="ui-monospace, monospace">447 passing</text>
+        <text x="46" y="24" textAnchor="middle" fontSize="9" fill={GREEN} fontFamily="ui-monospace, monospace">passing</text>
         <text x="338" y="24" textAnchor="end" fontSize="9" fill="#7C8DB5" fontFamily="ui-monospace, monospace">Vitest · JUnit · pytest</text>
         {rows.map((r, i) => (
           <g key={r} transform={`translate(14 ${42 + i * 19})`}>
