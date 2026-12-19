@@ -35,7 +35,6 @@ export const PLACES: Place[] = [
       p("bonn", "University of Bonn", "Abdul on the lawn in front of the University of Bonn main building"),
       p("cologne", "Cologne Cathedral by night", "Abdul in front of Cologne Cathedral at night"),
       p("rhine", "On the Rhine", "Abdul on a boat on the Rhine with a wooded hill behind"),
-      p("frankfurt", "Frankfurt skyline", "Abdul on a balcony with the Frankfurt high-rises behind"),
     ],
   },
   {
@@ -89,13 +88,5 @@ export const PLACES: Place[] = [
       p("poland-flag", "At the summit", "Abdul with open arms on a hilltop next to the Polish flag"),
       p("poland-view", "Looking further", "Abdul looking through a viewing telescope over forested hills"),
     ],
-  },
-  {
-    id: "sweden",
-    country: "Sweden",
-    mapName: "Sweden",
-    role: "Visited",
-    line: "Up north.",
-    photos: [],
   },
 ];

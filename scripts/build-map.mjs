@@ -25,7 +25,6 @@ const points = {
   luxembourg: point(6.13, 49.61),
   france: point(2.35, 48.86),
   poland: point(16.7, 50.6),
-  sweden: point(13.5, 56.2),
 };
 writeFileSync("src/data/map-paths.json", JSON.stringify({ countries, points }));
 console.log(countries.length, points);
