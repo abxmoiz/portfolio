@@ -19,7 +19,7 @@ import { TechIcon } from "@/components/ui/TechIcon";
 import { TechSwitcher } from "@/components/home/TechSwitcher";
 import { ProjectsShowcase } from "@/components/home/ProjectsShowcase";
 import { SectionTitle } from "@/components/ui/SectionTitle";
-import { JourneyButton } from "@/components/life/JourneyButton";
+import { PremergencySnapshot } from "@/components/charts/PremergencySnapshot";
 import { TechMarquee } from "@/components/home/TechMarquee";
 import { CareerTimeline } from "@/components/charts/CareerTimeline";
 import { ExperienceShowcase } from "@/components/home/ExperienceShowcase";
@@ -42,12 +42,9 @@ export default function HomePage() {
           <div className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
             <div className="min-w-0 lg:col-span-8">
               <div>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="inline-flex items-center rounded-full border border-blue-400/30 bg-blue-500/15 px-3.5 py-1 text-xs text-blue-200">
+                <div className="inline-flex items-center rounded-full border border-blue-400/30 bg-blue-500/15 px-3.5 py-1 text-xs text-blue-200">
                     <span>{PROFILE.status}</span>
                   </div>
-                  <JourneyButton />
-                </div>
               </div>
 
               <div className="mt-4 flex flex-row items-center gap-3.5 sm:mt-5 sm:gap-6">
@@ -162,11 +159,21 @@ export default function HomePage() {
         </ScrollReveal>
       </section>
 
+      {/* CURRENT ROLE AT A GLANCE */}
+      <section id="premergency" className="scroll-mt-28 space-y-6">
+        <ScrollReveal>
+          <SectionTitle n="02" eyebrow="Current role">
+            Premergency at a Glance
+          </SectionTitle>
+        </ScrollReveal>
+        <PremergencySnapshot />
+      </section>
+
       {/* SELECTED PROJECTS */}
       <section id="projects" className="scroll-mt-28 space-y-6">
         <ScrollReveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <SectionTitle n="02" eyebrow="Work" hint="Production work at Premergency plus my final-year IoT project. Open any card for the engineering trade-offs.">
+            <SectionTitle n="03" eyebrow="Work" hint="Production work at Premergency plus my final-year IoT project. Open any card for the engineering trade-offs.">
               Selected Projects
             </SectionTitle>
           </div>
@@ -187,7 +194,7 @@ export default function HomePage() {
       {/* CORE SKILLS */}
       <section id="skills" className="scroll-mt-28 space-y-6">
         <ScrollReveal>
-          <SectionTitle n="03" eyebrow="Toolbox">
+          <SectionTitle n="04" eyebrow="Toolbox">
             Core Skills
           </SectionTitle>
         </ScrollReveal>
@@ -201,7 +208,7 @@ export default function HomePage() {
       <section id="credentials" className="scroll-mt-28 space-y-6">
         <div id="education" className="scroll-mt-28" aria-hidden="true" />
         <ScrollReveal>
-          <SectionTitle n="04" eyebrow="Background">
+          <SectionTitle n="05" eyebrow="Background">
             Education &amp; Certifications
           </SectionTitle>
         </ScrollReveal>

@@ -17,8 +17,26 @@ const NAV_LINKS = [
   { label: "Skills", href: "/#skills" },
   { label: "Education", href: "/#credentials" },
   { label: "CVs", href: "/#contact" },
-  { label: "✦ My Journey", href: "/life" },
+  { label: "My Journey", href: "/life" },
 ];
+
+/** The one highlighted toolbar entry: the personal journey page. */
+function JourneyLink({ className, onMouseEnter }: { className?: string; onMouseEnter?: () => void }) {
+  return (
+    <Link
+      href="/life"
+      onMouseEnter={onMouseEnter}
+      className={cn(
+        "inline-flex shrink-0 rounded-full bg-gradient-to-r from-orange-500 via-amber-300 to-blue-500 p-[2px] shadow-[0_0_18px_rgba(249,115,22,0.6)] transition-transform hover:scale-105",
+        className
+      )}
+    >
+      <span className="whitespace-nowrap rounded-full bg-[#0B101D] px-2.5 py-1 text-xs font-bold text-white lg:px-3.5 lg:py-1.5 lg:text-sm">
+        ✦ <span className="hidden sm:inline">My </span>Journey
+      </span>
+    </Link>
+  );
+}
 
 export function Navbar() {
   const pathname = usePathname();
@@ -65,6 +83,9 @@ export function Navbar() {
           {NAV_LINKS.map((item) => {
             const isCurrentRoute = currentRouteHref === item.href;
             const showPill = activePillHref === item.href;
+            if (item.href === "/life") {
+              return <JourneyLink key={item.href} onMouseEnter={() => setHovered(null)} className="ml-1" />;
+            }
             return (
               <Link
                 key={item.href}
@@ -72,7 +93,6 @@ export function Navbar() {
                 onMouseEnter={() => setHovered(item.href)}
                 className={cn(
                   "relative rounded-full px-2.5 py-1.5 text-xs font-medium transition-colors lg:px-3.5 lg:py-2 lg:text-sm",
-                  item.href === "/life" && "border border-orange-400/60 bg-orange-500/20 font-semibold text-orange-100",
                   showPill || isCurrentRoute
                     ? "text-white"
                     : "text-slate-300 hover:text-white"
@@ -92,6 +112,7 @@ export function Navbar() {
         </div>
 
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 lg:gap-2.5">
+          <JourneyLink onMouseEnter={() => setHovered(null)} className="md:hidden" />
           <a
             href={PROFILE.linkedinUrl}
             target="_blank"
@@ -108,7 +129,7 @@ export function Navbar() {
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub Profile"
-            className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-white/20 bg-black text-white transition-colors hover:border-orange-400"
+            className="hidden h-8 w-8 sm:flex sm:h-9 sm:w-9 items-center justify-center rounded-full border border-white/20 bg-black text-white transition-colors hover:border-orange-400"
           >
             <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current" aria-hidden="true">
               <path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.2-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 015 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.5.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0012 2z" />
