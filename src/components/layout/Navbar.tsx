@@ -18,6 +18,7 @@ const NAV_LINKS = [
   { label: "Skills", href: "/#skills" },
   { label: "Credentials", href: "/#credentials" },
   { label: "CVs", href: "/#contact" },
+  { label: "Life", href: "/life" },
 ];
 
 export function Navbar() {
